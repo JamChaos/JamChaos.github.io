@@ -2,7 +2,7 @@
 (() => {
   function redirectOldInterestsLink() {
     if (location.hash !== '#interests') return false;
-    location.replace('interests.html');
+    location.replace('zone.html');
     return true;
   }
   if (redirectOldInterestsLink()) return;
