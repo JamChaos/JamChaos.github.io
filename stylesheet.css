@@ -133,15 +133,15 @@ span.highlight {
 .profile-portrait {
   display: block;
   position: relative;
-  aspect-ratio: 1;
+  aspect-ratio: 9 / 11;
   overflow: hidden;
 }
 
 .profile-portrait img {
   position: absolute;
-  width: 165%;
+  width: 340%;
   height: auto;
   left: 50%;
   top: 50%;
-  transform: translate(-46%, -57%);
+  transform: translate(-44%, -55.5%);
 }
