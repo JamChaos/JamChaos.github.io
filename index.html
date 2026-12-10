@@ -11,14 +11,20 @@
 </head>
 
 <body>
-  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr style="padding:0px">
-      <td style="padding:0px">
+  <div class="site-layout">
+    <nav class="section-menu" aria-label="Page sections">
+      <a href="#about" aria-current="location">About</a>
+      <a href="#research">Research</a>
+      <a href="#awards">Awards</a>
+      <a href="#interests">Interests</a>
+    </nav>
+    <main>
+      <section id="about" aria-labelledby="name">
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr style="padding:0px">
             <td style="padding:2.5%;width:63%;vertical-align:middle">
               <p style="text-align:center">
-                <name>Minchao Jiang (蒋敏超)</name>
+                <span id="name" role="heading" aria-level="1">Minchao Jiang (蒋敏超)</span>
               </p>
               <p>
                 I am a first-year Ph.D. student in a joint doctoral program between <strong>Shanghai Jiao Tong University</strong> and <strong>Eastern Institute of Technology, Ningbo</strong>.
@@ -45,10 +51,12 @@
             </td>
           </tr>
         </tbody></table>
+      </section>
+      <section id="research" aria-labelledby="research-title">
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
             <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Research</heading>
+              <h2 id="research-title">Research</h2>
               <p>
                 * indicates equal contribution.
                 <!--  Representative papers are <span class="highlight">highlighted</span>. -->
@@ -100,21 +108,11 @@
               <p>Given a few images with unknown camera poses, One-Shot Refiner reconstructs a scene with 3D Gaussians and uses a single diffusion step to recover fine detail in new views.</p>
             </td>
           </tr>
-          <tr onmouseout="mira_stop()" onmouseover="mira_start()">
+          <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
               <div class="one"style="display:flex; align-items:center; height:100%;">
                 <img src='images/e_2.jpg' width="160" style="margin-top: -40px;">
               </div>
-              <script type="text/javascript">
-                function zipnerf_start() {
-                  document.getElementById('zipnerf_image').style.opacity = "1";
-                }
-      
-                function zipnerf_stop() {
-                  document.getElementById('zipnerf_image').style.opacity = "0";
-                }
-                zipnerf_stop()
-              </script>
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <papertitle>VoteSplat: Hough Voting Gaussian Splatting for 3D Scene Understanding</papertitle>
@@ -132,21 +130,11 @@
               </p>
             </td>
           </tr>
-      <tr onmouseout="mira_stop()" onmouseover="mira_start()">
+      <tr>
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one" style="display:flex; align-items:center; height:100%;">
           <img src='images/UE4.png' width="160" style="margin-top: -50px;">
         </div>
-        <script type="text/javascript">
-          function zipnerf_start() {
-            document.getElementById('zipnerf_image').style.opacity = "1";
-          }
-
-          function zipnerf_stop() {
-            document.getElementById('zipnerf_image').style.opacity = "0";
-          }
-          zipnerf_stop()
-        </script>
       </td>
       <td style="padding:20px;width:75%;vertical-align:middle">
           <papertitle>UE4-NeRF: Neural Radiance Field for Real-Time Rendering of Large-Scale Scene</papertitle>
@@ -165,23 +153,22 @@
         </p>
       </td>
     </tr>
-    
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-          <tbody>
-            <tr>
-              <td style="padding:0px">
-                <br>
-                <p style="text-align:center;font-size:small;">
-                  Thanks <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a> for sharing the website template.
-                  <!-- <strong>Do not</strong> scrape the HTML from this page itself, as it includes analytics tags that you do not want on your own website &mdash; use the github code instead. Also, consider using <a href="https://leonidk.com/">Leonid Keselman</a>'s <a href="https://github.com/leonidk/new_website">Jekyll fork</a> of this page. -->
-                </p>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </td>
-    </tr>
-  </table>
+        </tbody></table>
+      </section>
+      <section id="awards" class="personal-section" aria-labelledby="awards-title">
+        <h2 id="awards-title">Awards</h2>
+        <p>National Scholarship × 2</p>
+      </section>
+      <section id="interests" class="personal-section" aria-labelledby="interests-title">
+        <h2 id="interests-title">Interests</h2>
+        <figure class="mount-hua">
+          <a href="images/huashan.jpg"><img loading="lazy" src="images/huashan.jpg" width="1279" height="1706" alt="At the inscribed stone on Mount Hua under the night sky"></a>
+          <figcaption>Mount Hua at night · 华山论剑</figcaption>
+        </figure>
+      </section>
+      <footer>Thanks to <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a> for sharing the website template.</footer>
+    </main>
+  </div>
+  <script src="section-nav.js"></script>
 </body>
-
 </html>
