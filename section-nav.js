@@ -1,6 +1,13 @@
 // Leave room between the last two anchor stops even when both sections fit on screen.
 (() => {
-  const links = [...document.querySelectorAll('.section-menu a')];
+  function redirectOldInterestsLink() {
+    if (location.hash !== '#interests') return false;
+    location.replace('interests.html');
+    return true;
+  }
+  if (redirectOldInterestsLink()) return;
+  window.addEventListener('hashchange', redirectOldInterestsLink);
+  const links = [...document.querySelectorAll('.section-menu a[href^="#"]')];
   const sections = links.map(link => document.getElementById(link.hash.slice(1)));
   let stops = [], frame = 0;
   function measure() {
