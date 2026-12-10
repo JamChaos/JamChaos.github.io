@@ -188,6 +188,19 @@ main section { scroll-margin-top: 72px; }
 #name { font-size: 32px; }
 main h2 { font-size: 22px; font-weight: 400; margin: 0; }
 .personal-section { margin: 20px; padding-top: 24px; border-top: 1px solid #e1e5e8; }
+#awards {
+  padding: 24px;
+  background: #f7f7f7;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: start;
+  gap: 12px 26px;
+}
+.award-list { margin: 0; padding-left: 1.3em; line-height: 1.6; }
+.award-list li + li { margin-top: 5px; }
+@media (max-width: 540px) {
+  #awards { grid-template-columns: 1fr; padding: 20px; }
+}
 .mount-hua { margin: 16px 0; }
 .mount-hua img { display: block; width: min(100%, 245px); height: auto; }
 .mount-hua figcaption { margin-top: 8px; color: #52606b; }
@@ -368,7 +381,10 @@ footer { margin: 40px 20px 20px; text-align: center; font-size: 13px; }
       </section>
       <section id="awards" class="personal-section" aria-labelledby="awards-title">
         <h2 id="awards-title">Honors and Awards</h2>
-        <p>National Scholarship × 2</p>
+        <ul class="award-list">
+          <li><strong>National Scholarship</strong>, 2025</li>
+          <li><strong>National Scholarship</strong>, 2024</li>
+        </ul>
       </section>
       <footer>Thanks to <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a> for sharing the website template.</footer>
     </main>
