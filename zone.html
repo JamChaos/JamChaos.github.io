@@ -142,8 +142,9 @@ main { max-width: 800px; margin: 12px auto 0; padding: 0 8px; }
 .photo-gallery {
   margin-top: 16px;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
-  gap: 20px;
+  max-width: 496px;
+  grid-template-columns: repeat(auto-fit, min(100%, 240px));
+  gap: 16px;
 }
 .photo-gallery figure { margin: 0; }
 .photo-gallery img { display: block; width: 100%; height: auto; }
