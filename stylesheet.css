@@ -130,12 +130,18 @@ span.highlight {
   background-color: #ffffd0;
 }
 
-.profile-portrait,
-.profile-portrait img {
+/* Show the 640 × 636 region starting at (237, 634) in the original photo. */
+.profile-portrait {
   display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 640 / 636;
 }
 
 .profile-portrait img {
-  width: 100%;
+  position: absolute;
+  width: calc(100% * 1279 / 640);
   height: auto;
+  left: calc(-100% * 237 / 640);
+  top: calc(-100% * 634 / 636);
 }
