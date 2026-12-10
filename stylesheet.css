@@ -130,18 +130,12 @@ span.highlight {
   background-color: #ffffd0;
 }
 
-.profile-portrait {
+.profile-portrait,
+.profile-portrait img {
   display: block;
-  position: relative;
-  aspect-ratio: 9 / 11;
-  overflow: hidden;
 }
 
 .profile-portrait img {
-  position: absolute;
-  width: 340%;
+  width: 100%;
   height: auto;
-  left: 50%;
-  top: 50%;
-  transform: translate(-44%, -55.5%);
 }
