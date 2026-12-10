@@ -5,7 +5,7 @@
   let stops = [], frame = 0;
   function measure() {
     const max = Math.max(0, document.documentElement.scrollHeight - innerHeight);
-    const inset = matchMedia('(max-width: 760px)').matches ? 52 : 18;
+    const inset = document.querySelector('.site-header').getBoundingClientRect().height + 12;
     const tops = sections.map(section => section.getBoundingClientRect().top + scrollY);
     stops = tops.map(top => Math.max(0, Math.min(top - inset, max)));
     for (let i = stops.length - 2; i >= 0; i--) {
